@@ -31,7 +31,7 @@
       "title": "tache en ligne",
       "description": "pourvoir afficher les taches en ligne superpose",
       "priority": "Low",
-      "status": "Done",
+      "status": "In progress",
       "startDate": "2026-04-13",
       "endDate": "2026-04-16",
       "id": "3DX5hFCc6o4"
@@ -39,7 +39,7 @@
     {
       "title": "lier new task",
       "description": "le but est de lier le bouton new task au formulaire pour qu'il s'affiche quand je clique sur le bouton ",
-      "priority": "Low",
+      "priority": "Medium",
       "status": "To do",
       "startDate": "2026-04-13",
       "endDate": "2026-04-13",

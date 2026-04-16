@@ -63,6 +63,9 @@
         },
         "serve": {
           "builder": "@angular/build:dev-server",
+          "options": {
+            "allowedHosts": ["festival-density-wooing.ngrok-free.dev"]
+          },
           "configurations": {
             "production": {
               "buildTarget": "TodoApp:build:production"

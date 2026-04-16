@@ -19,6 +19,10 @@ export class TaskService {
      return this.http.get<Task[]>(this.url).pipe(
       tap((data) => {
         this.tasksSubject.next(data)
+      }),
+      catchError((error:HttpErrorResponse) => {
+        console.error('Erreur de connexion au serveur de données (json-server est-il lancé ?):', error.message);
+        return throwError(() => new Error('Impossible de charger les tâches. Vérifiez que json-server tourne sur le port 8080.'));
       })
     )
   }
